@@ -181,6 +181,9 @@ FOOTER_TEMPLATE = """
 
           <h4 class="site-footer__subhead">Education</h4>
           <a href="{prefix}the-grid.html">The Grid →</a>
+
+          <h4 class="site-footer__subhead">Networking</h4>
+          <a href="{prefix}the-form.html">The Form →</a>
         </div>
 
         <div class="site-footer__column">
@@ -1597,9 +1600,20 @@ def build_journal_article(article):
 
 # ==================== MAIN ====================
 
+HAND_BUILT_PAGES = [
+    "the-grid.html", "the-grid-foundation.html", "the-grid-core.html",
+    "the-grid-launch.html", "the-form.html",
+]
+
+
 def build_sitemap():
     """Emit sitemap.xml listing every built page as its canonical www https URL."""
-    urls = sorted({canonical_url(f) for f in PAGES_BUILT})
+    urls = {canonical_url(f) for f in PAGES_BUILT}
+    # Hand-built pages that the generator does not write, but that should be indexed.
+    for name in HAND_BUILT_PAGES:
+        if (SITE_ROOT / name).exists():
+            urls.add(canonical_url(name))
+    urls = sorted(urls)
     lines = ['<?xml version="1.0" encoding="UTF-8"?>',
              '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for u in urls:
