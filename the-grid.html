@@ -134,18 +134,29 @@ p{margin:0 0 16px}
 .details li{margin-bottom:8px}
 .details li b{color:var(--text);font-weight:500}
 
+/* past sessions */
+.past{margin-top:var(--sp-m)}
+.past .head{margin-bottom:24px}
+.past h2{font-size:clamp(28px,4vw,40px)}
+.past-list{list-style:none;margin:0;padding:0;border-bottom:1px solid var(--line)}
+.past-list li{display:grid;grid-template-columns:150px 130px 1fr;gap:16px 24px;padding:20px 0;border-top:1px solid var(--line);font-size:15px;align-items:baseline}
+.past-list .pd{color:var(--text);font-family:var(--display);letter-spacing:.06em;text-transform:uppercase;font-size:15px}
+.past-list .pt{color:var(--red);font-size:var(--xs);letter-spacing:.16em;text-transform:uppercase}
+.past-list b{display:block;font-weight:500;color:var(--text)}
+.past-list div span{color:var(--muted)}
+@media (max-width:700px){.past-list li{grid-template-columns:1fr auto;gap:6px 16px}.past-list div{grid-column:1/-1}}
+
 /* courses */
 .courses{display:grid;grid-template-columns:repeat(3,1fr);column-gap:16px}
-.tile{order:1;text-align:left;border:1px solid var(--line);background:var(--surface);aspect-ratio:3/2;position:relative;overflow:hidden;transition:border-color .2s}
+.tile{order:1;display:block;text-decoration:none;color:inherit;text-align:left;border:1px solid var(--line);background:var(--surface);aspect-ratio:3/2;position:relative;overflow:hidden;transition:border-color .2s}
 .tile:hover{border-color:#555}
-.tile[aria-expanded=true]{border-color:var(--red)}
 .tile .tf{position:absolute;inset:0;padding:24px;display:flex;flex-direction:column;justify-content:space-between;background-image:linear-gradient(rgba(255,255,255,.03) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.03) 1px,transparent 1px);background-size:24px 24px}
 .tile .tf h3{font-size:clamp(28px,3.4vw,40px)}
 .tile .tf .yr{font-size:var(--sm);color:var(--muted)}
 .tile .tf .more{font-family:var(--display);letter-spacing:.1em;text-transform:uppercase;font-size:14px;color:var(--red)}
 .tile .tf .tag{font-size:var(--xs);letter-spacing:.16em;text-transform:uppercase;color:var(--red)}
 .tile.has-img{border-color:transparent}
-.tile.has-img[aria-expanded=true]{border-color:var(--red)}
+.tile.has-img:hover{border-color:var(--red)}
 .tile.has-img img{width:100%;height:100%;object-fit:cover}
 .panel{order:4;grid-column:1/-1}
 .panel.open .inner>div{margin-top:16px}
@@ -291,65 +302,6 @@ p{margin:0 0 16px}
     <article class="card">
       <div class="card-top">
         <div class="card-main">
-          <span class="label red">Sunday, 29 November 2026</span>
-          <h2>Fees, agreements and contracts.</h2>
-          <p class="muted">Good design gets you the client. A good contract gets you paid. College never teaches you how to quote, sign or get paid. Learn how architects charge in India, watch a real fee proposal built live, and know what to check before you sign an offer letter or a client agreement.</p>
-          <dl class="facts">
-            <dt>Time</dt><dd>11:00 AM IST</dd>
-            <dt>Length</dt><dd>90 minutes, including live Q&amp;A</dd>
-            <dt>Where</dt><dd>Microsoft Teams</dd>
-            <dt>For</dt><dd>5th year B.Arch students and fresh graduates. 4th years welcome</dd>
-          </dl>
-        </div>
-        <div class="card-side">
-          <div>
-            <span class="label">Seat</span>
-            <div class="price">&#8377;9<small>per student</small></div>
-            <p class="addon">Includes a <b>fee proposal template and agreement clause checklist</b>, shared when you submit the feedback form in the session.</p>
-            <p class="seats">Limited seats. Bookings close Sunday, 29 November at 9:00 AM.</p>
-          </div>
-          <div class="btn-row">
-            <a class="ib book" data-value="9" data-link="bookMasterclass29" data-img="images/grid/btn-book-now.png">Book now <span class="arr">&rarr;</span></a>
-            <button class="ib ghost" type="button" aria-expanded="false" aria-controls="wsDetails29" id="wsToggle29" data-img="images/grid/btn-learn-more.png">Learn more <span class="arr">+</span></button>
-          </div>
-        </div>
-      </div>
-      <div class="drop details" id="wsDetails29">
-        <div class="inner" inert>
-          <div class="details-grid">
-            <div>
-              <h3>What you learn</h3>
-              <ol>
-                <li><b>How architects charge in India.</b> Percentage, per sq ft, lump sum and per visit.</li>
-                <li><b>A fee proposal, live.</b> Built from scratch for a real project.</li>
-                <li><b>Clauses that protect you.</b> Scope, stages, payments, revisions and drawing ownership.</li>
-                <li><b>Before you sign.</b> What to check in an offer letter or internship letter, freelancing as a fresher, and why COA registration matters.</li>
-              </ol>
-            </div>
-            <div>
-              <h3>How it runs</h3>
-              <ul>
-                <li>After payment, you join the masterclass WhatsApp group.</li>
-                <li>The Teams link arrives before the session, by email and in the group.</li>
-                <li>Waiting room opens at 10:50 AM. We start at 11:00 sharp.</li>
-                <li>Polls and questions every few minutes. Join from a laptop if you can.</li>
-              </ul>
-            </div>
-            <div>
-              <h3>What you take home</h3>
-              <ul>
-                <li>Fee proposal template.</li>
-                <li>Agreement clause checklist.</li>
-                <li>Unlocked when you submit the feedback form during the session.</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </div>
-    </article>
-    <article class="card" style="margin-top:32px">
-      <div class="card-top">
-        <div class="card-main">
           <span class="label red">Sunday, 13 December 2026</span>
           <h2>Working drawings that get you hired.</h2>
           <p class="muted">College teaches you to present. Offices pay you to draw what can be built. See how a real office drawing set works, watch a student plan turn into a working drawing live, and learn what a firm checks in an intern's drawings in the first week.</p>
@@ -406,6 +358,19 @@ p{margin:0 0 16px}
         </div>
       </div>
     </article>
+
+    <div class="past" id="past">
+      <div class="head">
+        <span class="label">Already held</span>
+        <h2>Past sessions.</h2>
+      </div>
+      <ol class="past-list">
+        <li><span class="pd">Sun, 18 Oct 2026</span><span class="pt">Free workshop</span><div><b>What College Won&rsquo;t Teach You.</b><span>The first Grid workshop: what practice needs that college skips, and one lesson in depth.</span></div></li>
+        <li><span class="pd">Sun, 1 Nov 2026</span><span class="pt">Workshop</span><div><b>What College Won&rsquo;t Teach You, second run.</b><span>The same workshop, run again for students who missed the first.</span></div></li>
+        <li><span class="pd">Sun, 15 Nov 2026</span><span class="pt">Masterclass</span><div><b>BOQ masterclass.</b><span>How a BOQ is prepared, from live take-off to a priced BOQ, with one lesson each from Foundation, Core and Launch.</span></div></li>
+        <li><span class="pd">Sun, 29 Nov 2026</span><span class="pt">Masterclass</span><div><b>Fees, agreements and contracts.</b><span>How architects charge in India, a fee proposal built live, and the clauses that protect you.</span></div></li>
+      </ol>
+    </div>
   </div>
 </section>
 
@@ -415,121 +380,19 @@ p{margin:0 0 16px}
     <div class="head">
       <span class="label">Paid tracks</span>
       <h2>Three tracks, by where you are.</h2>
-      <p class="muted" style="margin-top:16px">Each track is eight live sessions of 60 minutes on Microsoft Teams, in batches of up to 40 students. Pick your year below to see the full plan.</p>
+      <p class="muted" style="margin-top:16px">Each track is eight live sessions of 60 minutes on Microsoft Teams, in batches of up to 40 students. Pick your year below to see the full plan for that track.</p>
     </div>
 
     <div class="courses">
-      <button class="tile t1" type="button" aria-expanded="false" aria-controls="p-foundation" data-img="images/grid/tile-foundation.jpg">
+      <a class="tile t1" href="the-grid-foundation" data-img="images/grid/tile-foundation.jpg">
         <span class="tf"><span><span class="tag">Foundation</span><h3>1st and 2nd year</h3></span><span><span class="yr">8 live sessions</span><br><span class="more">View details +</span></span></span>
-      </button>
-      <button class="tile t2" type="button" aria-expanded="false" aria-controls="p-core" data-img="images/grid/tile-core.jpg">
+      </a>
+      <a class="tile t2" href="the-grid-core" data-img="images/grid/tile-core.jpg">
         <span class="tf"><span><span class="tag">Core</span><h3>3rd and 4th year</h3></span><span><span class="yr">8 live sessions</span><br><span class="more">View details +</span></span></span>
-      </button>
-      <button class="tile t3" type="button" aria-expanded="false" aria-controls="p-launch" data-img="images/grid/tile-launch.jpg">
+      </a>
+      <a class="tile t3" href="the-grid-launch" data-img="images/grid/tile-launch.jpg">
         <span class="tf"><span><span class="tag">Launch</span><h3>5th year and graduates</h3></span><span><span class="yr">8 live sessions</span><br><span class="more">View details +</span></span></span>
-      </button>
-
-      <div class="drop panel p1" id="p-foundation"><div class="inner" inert><div>
-        <div class="cdetail">
-          <div>
-            <span class="label red">Foundation track</span>
-            <h3>Build the base college rushes past.</h3>
-            <p class="muted">For 1st and 2nd year students. You learn to see, sketch and think like an architect, then lock in the basics that every design studio assumes you already know.</p>
-            <ol class="sessions">
-              <li><div>Sketch to think like an architect <span>Observation, diagrams and quick perspectives. Draw to see, draw to decide.</span></div></li>
-              <li><div>The language of drawing <span>Scale, plan, section, elevation, line weights and dimensioning.</span></div></li>
-              <li><div>The human body as the unit <span>Anthropometrics and standard dimensions for everyday spaces.</span></div></li>
-              <li><div>How a building stands <span>Load path, columns, beams, walls and core materials.</span></div></li>
-              <li><div>Site and climate <span>Site analysis, sun path, wind, orientation and passive design.</span></div></li>
-              <li><div>Concept to plan <span>Zoning, bubble diagrams, circulation and adjacency.</span></div></li>
-              <li><div>Materials and site reality <span>Indian market materials, real rates and how things get built.</span></div></li>
-              <li><div>Presentation and documentation <span>Sheets, jury presentations and a portfolio that builds itself. Plus what the Core track holds for you.</span></div></li>
-            </ol>
-          </div>
-          <div>
-            <dl class="kv">
-              <dt>Format</dt><dd>8 live sessions, 60 minutes each, on Microsoft Teams</dd>
-              <dt>Batch</dt><dd>Up to 40 students</dd>
-              <dt>Work</dt><dd>Assignments and feedback on Google Classroom</dd>
-              <dt>Missed one?</dt><dd>Recordings of earlier sessions for late joiners</dd>
-            </dl>
-            <div class="fee" data-fee="foundation"></div>
-            <p class="fee-note">One-time fee for the full track. No GST.</p>
-            <div class="btn-row">
-              <a class="ib" data-link="payFoundation" data-img="images/grid/btn-pay-foundation.png" target="_blank" rel="noopener">Enrol in Foundation <span class="arr">&rarr;</span></a>
-              <a class="ib ghost" data-link="trackRegistration" data-img="images/grid/btn-register-track.png" target="_blank" rel="noopener">Register for a track <span class="arr">&rarr;</span></a>
-            </div>
-          </div>
-        </div>
-      </div></div></div>
-
-      <div class="drop panel p2" id="p-core"><div class="inner" inert><div>
-        <div class="cdetail">
-          <div>
-            <span class="label red">Core track</span>
-            <h3>Become the intern firms want.</h3>
-            <p class="muted">For 3rd and 4th year students. The software workflow firms actually use, then everything you need to walk into your internship ready to contribute from week one.</p>
-            <ol class="sessions">
-              <li><div>AutoCAD and SketchUp workflow <span>Templates, layers, blocks, layouts and plotting the way offices work.</span></div></li>
-              <li><div>Byelaws on a real plot <span>FAR, ground coverage, setbacks, height, parking and NBC basics.</span></div></li>
-              <li><div>Working drawings <span>Plans, sections, schedules and what makes a drawing buildable.</span></div></li>
-              <li><div>Services and detailing <span>Plumbing, electrical, drainage, toilet, staircase and waterproofing details.</span></div></li>
-              <li><div>Internship portfolio and CV <span>What firms screen for, ruthless editing and a one-page CV.</span></div></li>
-              <li><div>Finding the right firm <span>Shortlisting, application emails, interviews and design tests.</span></div></li>
-              <li><div>How an office works <span>Hierarchy, project stages, drawing issues, BOQ basics and site coordination.</span></div></li>
-              <li><div>Making the internship count <span>Your first 30 days, COA training requirements and turning it into a job offer. Plus what the Launch track holds for you.</span></div></li>
-            </ol>
-          </div>
-          <div>
-            <dl class="kv">
-              <dt>Format</dt><dd>8 live sessions, 60 minutes each, on Microsoft Teams</dd>
-              <dt>Batch</dt><dd>Up to 40 students</dd>
-              <dt>Work</dt><dd>Assignments and feedback on Google Classroom</dd>
-              <dt>After</dt><dd>Strong performers can be recommended to firms in our architects&rsquo; network</dd>
-            </dl>
-            <div class="fee" data-fee="core"></div>
-            <p class="fee-note">One-time fee for the full track. No GST.</p>
-            <div class="btn-row">
-              <a class="ib" data-link="payCore" data-img="images/grid/btn-pay-core.png" target="_blank" rel="noopener">Enrol in Core <span class="arr">&rarr;</span></a>
-              <a class="ib ghost" data-link="trackRegistration" data-img="images/grid/btn-register-track.png" target="_blank" rel="noopener">Register for a track <span class="arr">&rarr;</span></a>
-            </div>
-          </div>
-        </div>
-      </div></div></div>
-
-      <div class="drop panel p3" id="p-launch"><div class="inner" inert><div>
-        <div class="cdetail">
-          <div>
-            <span class="label red">Launch track</span>
-            <h3>Get hired, and hold your own.</h3>
-            <p class="muted">For 5th year students and fresh graduates. Your portfolio, your CV, the interview and the practical test, then your first year inside a firm.</p>
-            <ol class="sessions">
-              <li><div>Thesis as a career move <span>Choosing and scoping a topic that anchors your job portfolio.</span></div></li>
-              <li><div>Job portfolio and interviews <span>Firm-specific portfolios, design tests, salary benchmarks and negotiation.</span></div></li>
-              <li><div>Career map <span>Firm types, roles, realistic salaries, job vs practice vs a Master's.</span></div></li>
-              <li><div>COA and professional practice <span>Registration, the Architects Act, code of conduct and liability.</span></div></li>
-              <li><div>Clients <span>Taking a brief, presenting, revisions and saying no without losing the project.</span></div></li>
-              <li><div>Fees, contracts and money <span>Fee methods, agreements, payment stages, invoicing and GST basics.</span></div></li>
-              <li><div>Site and project management <span>Schedules, contractors, site visits, snag lists and handover.</span></div></li>
-              <li><div>Your first 90 days in a firm <span>What firms expect from a junior architect and how to grow in year one. Plus an introduction to The Form.</span></div></li>
-            </ol>
-          </div>
-          <div>
-            <dl class="kv">
-              <dt>Format</dt><dd>8 live sessions, 60 minutes each, on Microsoft Teams</dd>
-              <dt>Batch</dt><dd>Up to 40 students</dd>
-              <dt>Work</dt><dd>Assignments and feedback on Google Classroom</dd>
-              <dt>Missed one?</dt><dd>Recordings of earlier sessions for late joiners</dd>
-            </dl>
-            <div class="fee" data-fee="launch"></div>
-            <p class="fee-note">One-time fee for the full track. No GST.</p>
-            <div class="btn-row">
-              <a class="ib" data-link="payLaunch" data-img="images/grid/btn-pay-launch.png" target="_blank" rel="noopener">Enrol in Launch <span class="arr">&rarr;</span></a>
-              <a class="ib ghost" data-link="trackRegistration" data-img="images/grid/btn-register-track.png" target="_blank" rel="noopener">Register for a track <span class="arr">&rarr;</span></a>
-            </div>
-          </div>
-        </div>
-      </div></div></div>
+      </a>
     </div>
   </div>
 </section>
@@ -569,13 +432,13 @@ p{margin:0 0 16px}
     <div class="head">
       <span class="label">Workshop ratings</span>
       <h2>Rated by the students in the room.</h2>
-      <p class="muted" style="margin-top:16px">From the feedback students gave after our &ldquo;What College Won&rsquo;t Teach You&rdquo; workshops.</p>
+      <p class="muted" style="margin-top:16px">From the feedback students and young architects gave after our workshops and masterclasses.</p>
     </div>
     <div class="stats">
-      <div class="stat"><b>4.47<small>/5</small></b><span>Average rating</span></div>
-      <div class="stat"><b>8.39<small>/10</small></b><span>Likelihood to recommend</span></div>
-      <div class="stat"><b>55</b><span>Students gave feedback</span></div>
-      <div class="stat"><b>225+</b><span>Students in The Grid</span></div>
+      <div class="stat"><b>4.42<small>/5</small></b><span>Average rating</span></div>
+      <div class="stat"><b>8.30<small>/10</small></b><span>Likelihood to recommend</span></div>
+      <div class="stat"><b>69</b><span>Feedback responses</span></div>
+      <div class="stat"><b>280+</b><span>Students in The Grid</span></div>
     </div>
 
     <!-- Quotes used with each student's permission to show first name and college. -->
@@ -606,8 +469,6 @@ p{margin:0 0 16px}
     <div class="hub">
       <div class="hub-item"><div><h3>Join The Grid</h3><p>Free. Register once and you are added to the student group.</p></div>
         <a class="ib" data-link="joinGrid" data-img="images/grid/btn-join-grid.png" target="_blank" rel="noopener">Join The Grid, free <span class="arr">&rarr;</span></a></div>
-      <div class="hub-item"><div><h3>Book the 29 November masterclass</h3><p>Fees, agreements and contracts. Sunday, 29 November, 11 AM on Microsoft Teams. &#8377;9 seat.</p></div>
-        <a class="ib book" data-value="9" data-link="bookMasterclass29" data-img="images/grid/btn-book-now.png">Book now <span class="arr">&rarr;</span></a></div>
       <div class="hub-item"><div><h3>Book the 13 December masterclass</h3><p>Working drawings that get you hired. Sunday, 13 December, 11 AM on Microsoft Teams. &#8377;99 seat.</p></div>
         <a class="ib book" data-value="99" data-link="bookMasterclass" data-img="images/grid/btn-book-now.png">Book now <span class="arr">&rarr;</span></a></div>
       <div class="hub-item"><div><h3>Register for a paid track</h3><p>One form for Foundation, Core and Launch. Pick your track and pay on the next step.</p></div>
@@ -653,8 +514,8 @@ p{margin:0 0 16px}
 </footer>
 
 <div class="sticky" role="region" aria-label="Book the masterclass">
-  <div class="meta"><b>Masterclass, Sun 29 Nov</b><span class="muted">11 AM &middot; &#8377;9 seat</span></div>
-  <a class="book" data-value="9" data-link="bookMasterclass29">Book now</a>
+  <div class="meta"><b>Masterclass, Sun 13 Dec</b><span class="muted">11 AM &middot; &#8377;99 seat</span></div>
+  <a class="book" data-value="99" data-link="bookMasterclass">Book now</a>
 </div>
 
 <script>
@@ -666,7 +527,6 @@ var CONFIG = {
   links: {
     joinGrid:          "https://forms.gle/pm9CzFH2cQ46eSZz9",
     bookMasterclass:   "https://rzp.io/rzp/MtQtOYn",
-    bookMasterclass29: "https://rzp.io/rzp/LnuEjGIY",
     trackRegistration: "https://forms.gle/xZEXbtw9gkFb8xkf9",
     payFoundation:     "https://rzp.io/rzp/Cok6P6Q",
     payCore:           "https://rzp.io/rzp/Xc3c3qm",
@@ -723,25 +583,12 @@ var CONFIG = {
     if (open) inner.removeAttribute('inert'); else inner.setAttribute('inert', '');
   }
 
-  ['wsToggle', 'wsToggle29'].forEach(function (id) {
+  ['wsToggle'].forEach(function (id) {
     var b = document.getElementById(id);
     if (!b) return;
     var p = document.getElementById(b.getAttribute('aria-controls'));
     b.addEventListener('click', function () {
       setOpen(b, p, b.getAttribute('aria-expanded') !== 'true');
-    });
-  });
-
-  var tiles = document.querySelectorAll('.tile');
-  tiles.forEach(function (t) {
-    t.addEventListener('click', function () {
-      var opening = t.getAttribute('aria-expanded') !== 'true';
-      tiles.forEach(function (o) { setOpen(o, document.getElementById(o.getAttribute('aria-controls')), false); });
-      if (opening) {
-        var p = document.getElementById(t.getAttribute('aria-controls'));
-        setOpen(t, p, true);
-        setTimeout(function () { p.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); }, 120);
-      }
     });
   });
 

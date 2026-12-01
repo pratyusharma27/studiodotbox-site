@@ -1,0 +1,612 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Form | Studio Dotbox</title>
+<meta name="description" content="The Form by Studio Dotbox: a national network of practising architects across India, organised in WhatsApp state groups. Register to join.">
+<link rel="canonical" href="https://www.studiodotbox.com/the-form">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="The Form by Studio Dotbox">
+<meta property="og:description" content="A national network of practising architects across India, organised by state, run by Studio Dotbox.">
+<meta property="og:url" content="https://www.studiodotbox.com/the-form">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap">
+
+<!-- Microsoft Clarity -->
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zeme8k8gbs");
+</script>
+
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1129048959534813');
+fbq('track','PageView');
+</script>
+
+<style>
+:root{
+  --red:#E8000D; --bg:#0A0A0A; --text:#EEEEEE; --muted:#999999; --line:#2A2A2A; --surface:#161616;
+  --display:"Oswald","Arial Narrow",Arial,sans-serif;
+  --body:"DM Sans","Helvetica Neue",Helvetica,Arial,sans-serif;
+  --h1:64px; --h2:44px; --h3:24px; --lg:20px; --base:17px; --sm:14px; --xs:12px;
+  --sp-s:32px; --sp-m:96px; --sp-l:140px;
+}
+@media (max-width:768px){:root{--h1:44px;--h2:32px;--h3:21px;--lg:18px;--base:16px;--sp-m:64px;--sp-l:72px}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--body);font-size:var(--base);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img{max-width:100%;display:block}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+.container{max-width:1200px;margin:0 auto;padding:0 24px}
+@media (max-width:600px){.container{padding:0 16px}}
+h1,h2,h3{font-family:var(--display);font-weight:600;text-transform:uppercase;letter-spacing:.01em;line-height:1.05;margin:0}
+h1{font-size:var(--h1)} h2{font-size:var(--h2)} h3{font-size:var(--h3);letter-spacing:.02em}
+p{margin:0 0 16px}
+.label{display:block;font-size:var(--xs);letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:14px}
+.label.red{color:var(--red)}
+.muted{color:var(--muted)}
+.section{padding:var(--sp-m) 0;border-top:1px solid var(--line)}
+.head{max-width:720px;margin-bottom:40px}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:30;background:rgba(10,10,10,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.site-header .container{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.logo img{height:22px;width:auto}
+.nav{display:flex;gap:26px;font-size:var(--sm)}
+.nav a{text-decoration:none;color:var(--muted)}
+.nav a:hover{color:var(--text)}
+@media (max-width:900px){.nav{display:none}}
+
+/* image-swappable buttons: CSS fallback until the ChatGPT image is in place */
+.ib{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 28px;font-family:var(--display);font-size:18px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;border:1px solid var(--red);background:var(--red);color:#fff;transition:background .2s,border-color .2s}
+.ib:hover{background:#c4000b}
+.ib.ghost{background:transparent;border-color:#555;color:var(--text)}
+.ib.ghost:hover{border-color:var(--text)}
+@media (max-width:600px){.ib{font-size:16px;letter-spacing:.05em;padding:0 18px}}
+.ib .arr{color:inherit}
+.ib.ghost .arr{color:var(--red)}
+.ib.has-img{padding:0;border:0;background:none;min-height:0;width:var(--w,360px);max-width:100%}
+.ib.has-img:hover{background:none;filter:brightness(1.08)}
+.ib.has-img img{width:100%;height:auto}
+.btn-row{display:flex;flex-wrap:wrap;gap:14px}
+
+/* hero */
+.hero{padding:var(--sp-l) 0 var(--sp-m)}
+.hero-grid{display:grid;grid-template-columns:minmax(220px,420px) 1fr;gap:72px;align-items:center}
+@media (max-width:860px){.hero-grid{grid-template-columns:1fr;gap:40px}}
+.grid-logo{aspect-ratio:1/1;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+@media (max-width:860px){.grid-logo{max-width:260px}}
+.grid-logo img{width:100%;height:100%;object-fit:contain;position:relative;z-index:1}
+.grid-logo .fallback{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:28px 28px}
+.grid-logo .fallback b{font-family:var(--display);font-size:56px;letter-spacing:.06em;line-height:1}
+.grid-logo .fallback span{font-size:var(--xs);letter-spacing:.2em;text-transform:uppercase;color:var(--red)}
+.hero h1 span{color:var(--red)}
+.hero .lead{font-size:var(--lg);margin:24px 0 28px;max-width:640px}
+.benefits{list-style:none;margin:0 0 36px;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 28px}
+@media (max-width:600px){.benefits{grid-template-columns:1fr}}
+.benefits li{padding:14px 0 14px 22px;border-top:1px solid var(--line);position:relative;font-size:15px}
+.benefits li::before{content:"";position:absolute;left:0;top:23px;width:8px;height:8px;background:var(--red)}
+.benefits b{font-weight:600;display:block}
+.benefits span{color:var(--muted)}
+
+/* dropdown mechanics */
+.drop{display:grid;grid-template-rows:0fr;transition:grid-template-rows .35s ease}
+.drop>.inner{overflow:hidden;min-height:0}
+.drop.open{grid-template-rows:1fr}
+
+/* workshop card */
+.card{border:1px solid var(--line);background:var(--surface)}
+.card-top{display:grid;grid-template-columns:1.5fr 1fr}
+@media (max-width:860px){.card-top{grid-template-columns:1fr}}
+.card-main{padding:40px}
+.card-side{padding:40px;border-left:1px solid var(--line);display:flex;flex-direction:column;justify-content:space-between;gap:28px}
+@media (max-width:860px){.card-side{border-left:0;border-top:1px solid var(--line)}}
+@media (max-width:600px){.card-main,.card-side{padding:24px}}
+.card h2{font-size:clamp(28px,4vw,40px);margin-bottom:16px}
+.facts{display:grid;grid-template-columns:auto 1fr;gap:10px 24px;margin:28px 0 0;font-size:var(--sm)}
+.facts dt{color:var(--muted);text-transform:uppercase;letter-spacing:.12em;font-size:var(--xs);padding-top:2px}
+.facts dd{margin:0}
+.price{font-family:var(--display);font-size:64px;font-weight:600;line-height:1}
+.price small{font-family:var(--body);font-size:var(--sm);color:var(--muted);font-weight:400;margin-left:6px}
+.addon{font-size:var(--sm);color:var(--muted);margin:14px 0 0}
+.addon b{color:var(--text);font-weight:500}
+.seats{font-size:var(--sm);color:var(--red);margin:12px 0 0}
+.card-side .btn-row{flex-direction:column}
+.card-side .ib{width:100%}
+.card-side .ib.has-img{width:100%}
+.details{border-top:1px solid var(--line)}
+.details-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;padding:40px}
+@media (max-width:860px){.details-grid{grid-template-columns:1fr;gap:28px}}
+@media (max-width:600px){.details-grid{padding:24px}}
+.details h3{font-size:18px;margin-bottom:14px}
+.details ol,.details ul{margin:0;padding-left:20px;font-size:15px;color:var(--muted)}
+.details li{margin-bottom:8px}
+.details li b{color:var(--text);font-weight:500}
+
+/* past sessions */
+.past{margin-top:var(--sp-m)}
+.past .head{margin-bottom:24px}
+.past h2{font-size:clamp(28px,4vw,40px)}
+.past-list{list-style:none;margin:0;padding:0;border-bottom:1px solid var(--line)}
+.past-list li{display:grid;grid-template-columns:150px 130px 1fr;gap:16px 24px;padding:20px 0;border-top:1px solid var(--line);font-size:15px;align-items:baseline}
+.past-list .pd{color:var(--text);font-family:var(--display);letter-spacing:.06em;text-transform:uppercase;font-size:15px}
+.past-list .pt{color:var(--red);font-size:var(--xs);letter-spacing:.16em;text-transform:uppercase}
+.past-list b{display:block;font-weight:500;color:var(--text)}
+.past-list div span{color:var(--muted)}
+@media (max-width:700px){.past-list li{grid-template-columns:1fr auto;gap:6px 16px}.past-list div{grid-column:1/-1}}
+
+/* courses */
+.courses{display:grid;grid-template-columns:repeat(3,1fr);column-gap:16px}
+.tile{order:1;display:block;text-decoration:none;color:inherit;text-align:left;border:1px solid var(--line);background:var(--surface);aspect-ratio:3/2;position:relative;overflow:hidden;transition:border-color .2s}
+.tile:hover{border-color:#555}
+.tile .tf{position:absolute;inset:0;padding:24px;display:flex;flex-direction:column;justify-content:space-between;background-image:linear-gradient(rgba(255,255,255,.03) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.03) 1px,transparent 1px);background-size:24px 24px}
+.tile .tf h3{font-size:clamp(28px,3.4vw,40px)}
+.tile .tf .yr{font-size:var(--sm);color:var(--muted)}
+.tile .tf .more{font-family:var(--display);letter-spacing:.1em;text-transform:uppercase;font-size:14px;color:var(--red)}
+.tile .tf .tag{font-size:var(--xs);letter-spacing:.16em;text-transform:uppercase;color:var(--red)}
+.tile.has-img{border-color:transparent}
+.tile.has-img:hover{border-color:var(--red)}
+.tile.has-img img{width:100%;height:100%;object-fit:cover}
+.panel{order:4;grid-column:1/-1}
+.panel.open .inner>div{margin-top:16px}
+.cdetail{border:1px solid var(--line);border-top:3px solid var(--red);background:var(--surface);padding:40px;display:grid;grid-template-columns:1.2fr 1fr;gap:48px}
+@media (max-width:860px){.cdetail{grid-template-columns:1fr;gap:28px;padding:24px}}
+.cdetail h3{font-size:32px;margin-bottom:8px}
+.sessions{list-style:none;margin:20px 0 0;padding:0;counter-reset:s}
+.sessions li{display:grid;grid-template-columns:48px 1fr;padding:12px 0;border-top:1px solid var(--line);font-size:15px;counter-increment:s}
+.sessions li::before{content:"S" counter(s);color:var(--red);font-family:var(--display);letter-spacing:.06em}
+.sessions li span{color:var(--muted)}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:10px 20px;font-size:var(--sm);margin:0 0 28px}
+.kv dt{color:var(--muted);text-transform:uppercase;letter-spacing:.12em;font-size:var(--xs);padding-top:2px}
+.kv dd{margin:0}
+.fee{font-family:var(--display);font-size:44px;line-height:1;margin-bottom:6px}
+.fee-note{font-size:var(--sm);color:var(--muted);margin-bottom:24px}
+.cdetail .btn-row{flex-direction:column}
+.cdetail .ib,.cdetail .ib.has-img{width:100%}
+@media (max-width:700px){
+  .courses{grid-template-columns:1fr;row-gap:0}
+  .tile{margin-top:16px}
+  .t1{order:1}.p1{order:2}.t2{order:3}.p2{order:4}.t3{order:5}.p3{order:6}
+}
+
+/* about */
+.about{display:grid;grid-template-columns:minmax(260px,440px) 1fr;gap:72px;align-items:start}
+@media (max-width:860px){.about{grid-template-columns:1fr;gap:36px}}
+.portrait{aspect-ratio:4/5;background:var(--surface);border:1px solid var(--line);position:relative;overflow:hidden}
+@media (max-width:860px){.portrait{max-width:360px}}
+.portrait img{width:100%;height:100%;object-fit:cover;position:relative;z-index:1}
+.portrait .fallback{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:var(--sm);text-align:center;padding:24px}
+.about h2{margin-bottom:24px}
+.about p{max-width:640px}
+.creds{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:28px 0}
+@media (max-width:600px){.creds{grid-template-columns:1fr 1fr}}
+.creds div{padding:16px 12px 16px 0}
+.creds b{display:block;font-family:var(--display);font-size:26px;font-weight:500;line-height:1.1}
+.creds span{font-size:var(--xs);color:var(--muted);text-transform:uppercase;letter-spacing:.1em}
+.social{display:flex;flex-wrap:wrap;gap:10px}
+.soc{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border:1px solid #555;text-decoration:none;font-family:var(--display);text-transform:uppercase;letter-spacing:.1em;font-size:15px}
+.soc:hover{border-color:var(--red);color:var(--red)}
+
+/* ratings and testimonials */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-bottom:40px}
+@media (max-width:760px){.stats{grid-template-columns:1fr 1fr}}
+.stat{background:var(--bg);padding:28px 24px}
+.stat b{display:block;font-family:var(--display);font-size:52px;font-weight:600;line-height:1}
+.stat b small{font-size:24px;color:var(--muted)}
+.stat span{font-size:var(--sm);color:var(--muted)}
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media (max-width:860px){.quotes{grid-template-columns:1fr}}
+.quote{border:1px solid var(--line);padding:28px;margin:0;display:flex;flex-direction:column;justify-content:space-between;gap:20px;background:var(--surface)}
+.quote.placeholder{border-style:dashed;background:transparent}
+.quote blockquote{margin:0;font-size:var(--lg);line-height:1.5}
+.quote blockquote::before{content:"\201C";display:block;font-family:var(--display);color:var(--red);font-size:48px;line-height:.6;margin-bottom:12px}
+.quote figcaption{font-size:var(--sm);color:var(--muted)}
+.quote figcaption b{color:var(--text);font-weight:500;display:block}
+.stars{color:var(--red);letter-spacing:2px;font-size:15px}
+
+/* links hub */
+.hub{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+@media (max-width:760px){.hub{grid-template-columns:1fr}}
+.hub-item{background:var(--bg);padding:28px;display:flex;flex-direction:column;gap:18px;justify-content:space-between}
+.hub-item h3{font-size:20px;margin-bottom:6px}
+.hub-item p{color:var(--muted);font-size:15px;margin:0}
+.hub-item .ib,.hub-item .ib.has-img{width:100%;max-width:440px}
+
+/* faq */
+.faq-wrap{display:grid;grid-template-columns:1fr 1.6fr;gap:72px}
+@media (max-width:860px){.faq-wrap{grid-template-columns:1fr;gap:28px}}
+.faq details{border-top:1px solid var(--line);padding:20px 0}
+.faq details:last-child{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;font-size:var(--lg);font-weight:500}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--red);font-size:26px;line-height:1;flex:none}
+.faq details[open] summary::after{content:"\2212"}
+.faq details p{color:var(--muted);margin:12px 0 0;max-width:720px}
+.faq details a{color:var(--text)}
+
+/* footer + sticky */
+.site-footer{border-top:1px solid var(--line);padding:32px 0 120px;font-size:var(--sm);color:var(--muted)}
+.site-footer .container{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
+.site-footer a{text-decoration:none}
+.site-footer a:hover{color:var(--text)}
+@media (min-width:769px){.site-footer{padding-bottom:32px}}
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:20;background:rgba(10,10,10,.97);border-top:1px solid var(--line);padding:12px 16px calc(12px + env(safe-area-inset-bottom,0px));display:none;align-items:center;justify-content:space-between;gap:12px}
+.sticky .meta{font-size:var(--sm);line-height:1.3}
+.sticky .meta b{display:block;font-weight:600}
+.sticky a{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;background:var(--red);color:#fff;text-decoration:none;font-family:var(--display);text-transform:uppercase;letter-spacing:.08em;flex:none}
+@media (max-width:768px){.sticky{display:flex}}
+/* the form */
+.form-logo .fallback b{font-size:52px}
+.form-logo .fallback{background-size:28px 28px}
+.form-logo .fallback .dot{width:12px;height:12px;background:var(--red);border-radius:50%;margin-bottom:10px}
+.steps3{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+@media (max-width:860px){.steps3{grid-template-columns:1fr}}
+.steps3 div{background:var(--bg);padding:32px 28px}
+.steps3 b{display:block;font-family:var(--display);font-size:44px;color:var(--red);line-height:1;margin-bottom:16px}
+.steps3 h3{font-size:20px;margin-bottom:8px}
+.steps3 p{color:var(--muted);font-size:15px;margin:0}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media (max-width:860px){.split{grid-template-columns:1fr}}
+.panel2{border:1px solid var(--line);background:var(--surface);padding:40px;display:flex;flex-direction:column;gap:20px;justify-content:space-between}
+@media (max-width:600px){.panel2{padding:24px}}
+.panel2 h3{font-size:28px}
+.panel2 p{color:var(--muted);margin:0}
+.panel2 .ib{align-self:flex-start}
+/* registration form */
+.reg{border:1px solid var(--line);border-top:3px solid var(--red);background:var(--surface);padding:40px}
+@media (max-width:600px){.reg{padding:24px}}
+.fgrid{display:grid;grid-template-columns:1fr 1fr;gap:24px 24px}
+@media (max-width:700px){.fgrid{grid-template-columns:1fr}}
+.field{display:flex;flex-direction:column;gap:8px}
+.field.full{grid-column:1/-1}
+.field label,.field legend{font-size:var(--xs);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.field label i,.field legend i{color:var(--red);font-style:normal}
+.field input,.field select,.field textarea{font:inherit;color:var(--text);background:var(--bg);border:1px solid var(--line);padding:14px 16px;min-height:52px;border-radius:0;width:100%}
+.field textarea{min-height:120px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--red)}
+.field select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--red) 50%),linear-gradient(135deg,var(--red) 50%,transparent 50%);background-position:calc(100% - 20px) 50%,calc(100% - 15px) 50%;background-size:5px 5px;background-repeat:no-repeat}
+fieldset.field{border:0;padding:0;margin:0}
+.checks{display:grid;grid-template-columns:1fr 1fr;gap:10px 24px;margin-top:4px}
+@media (max-width:700px){.checks{grid-template-columns:1fr}}
+.checks label,.field label.consent{display:flex;gap:12px;align-items:flex-start;font-size:15px;color:var(--text);text-transform:none;letter-spacing:0;cursor:pointer}
+.checks input,.consent input{width:18px;height:18px;min-height:0;margin:3px 0 0;accent-color:var(--red);flex:none}
+.hint{font-size:var(--sm);color:var(--muted)}
+.form-foot{display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between;margin-top:32px;padding-top:28px;border-top:1px solid var(--line)}
+.form-msg{font-size:var(--sm);color:var(--red);margin:0}
+.ib[disabled]{opacity:.6;cursor:wait}
+.hp{position:absolute;left:-9999px}
+</style>
+</head>
+<body>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1129048959534813&ev=PageView&noscript=1" alt=""></noscript>
+
+<header class="site-header">
+  <div class="container">
+    <a class="logo" href="/" aria-label="Studio Dotbox home"><img src="images/logo.svg" alt="Studio Dotbox"></a>
+    <nav class="nav" aria-label="Page">
+      <a href="#members">Membership</a>
+      <a href="#how">How it works</a>
+      <a href="#hiring">Hiring</a>
+      <a href="#register">Register</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- 1. HERO -->
+<section class="hero">
+  <div class="container hero-grid">
+    <div class="grid-logo form-logo">
+      <!-- The Form logo: images/form/form-logo.png, 1000 x 1000 px, transparent PNG -->
+      <img src="images/form/form-logo.png" alt="The Form by Studio Dotbox" onerror="this.remove()" onload="var f=this.nextElementSibling;if(f)f.remove()">
+      <div class="fallback" aria-hidden="true"><i class="dot"></i><b>THE FORM</b><span>by Studio Dotbox</span></div>
+    </div>
+    <div>
+      <span class="label red">For practising architects</span>
+      <h1>A network that works for practice<span>.</span></h1>
+      <p class="lead">The Form is a national network of architects across India, organised by state and run by Ar. Pratyush Sharma of Studio Dotbox. It exists for the parts of practice nobody teaches: finding the right people, the right vendors and the right information, without the noise of open groups.</p>
+      <ul class="benefits">
+        <li><b>The Monday Brief</b><span>A short weekly note for practice owners, every Monday.</span></li>
+        <li><b>Industry news every Friday</b><span>One A4 page of what changed in architecture, interiors and real estate.</span></li>
+        <li><b>Your state group</b><span>Architects from your region, in one moderated WhatsApp group.</span></li>
+        <li><b>Members only</b><span>Every member registers with a COA number. No sellers, no spam.</span></li>
+      </ul>
+      <div class="btn-row">
+        <a class="ib" href="#register" style="--w:360px">Register for The Form <span class="arr">&rarr;</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 2. WHAT MEMBERS GET -->
+<section class="section" id="members">
+  <div class="container">
+    <div class="head">
+      <span class="label">Membership</span>
+      <h2>What members get.</h2>
+      <p class="muted" style="margin-top:16px">Membership is free. The Form is built around what a practice owner needs week to week, not around posting for reach.</p>
+    </div>
+    <div class="hub">
+      <div class="hub-item"><div><h3>The Monday Brief</h3><p>One focused note at the start of each week on running a practice: fees, contracts, teams, clients and process.</p></div></div>
+      <div class="hub-item"><div><h3>Friday industry news</h3><p>A single-page PDF of the week&rsquo;s relevant news in architecture, interiors and real estate, with an India and NCR bias.</p></div></div>
+      <div class="hub-item"><div><h3>Free resources</h3><p>Templates, checklists and reference sheets shared with members as they are made.</p></div></div>
+      <div class="hub-item"><div><h3>Vendors and contractors</h3><p>Introductions to vendors and contractors, including vendor presentations run for members.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. HOW IT WORKS -->
+<section class="section" id="how">
+  <div class="container">
+    <div class="head">
+      <span class="label">How joining works</span>
+      <h2>Three steps in.</h2>
+    </div>
+    <div class="steps3">
+      <div><b>01</b><h3>Register</h3><p>Fill in the form below with your COA number and practice details. It takes about three minutes.</p></div>
+      <div><b>02</b><h3>Pick your groups</h3><p>On the next page, choose up to three state groups and request to join on WhatsApp.</p></div>
+      <div><b>03</b><h3>Introduce yourself</h3><p>Once approved, post a short introduction in your group: who you are, your firm and the work you do.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. HIRING AND PARTNERS -->
+<section class="section" id="hiring">
+  <div class="container">
+    <div class="head">
+      <span class="label">Beyond the groups</span>
+      <h2>Hiring and partners.</h2>
+    </div>
+    <div class="split">
+      <div class="panel2">
+        <div>
+          <span class="label red">For members</span>
+          <h3>Hiring support for members.</h3>
+          <p style="margin-top:12px">Interns and fresh architects, many trained through our student programmes at The Grid. Details on request.</p>
+        </div>
+        <a class="ib ghost" data-link="hiringEnquiry">Ask about hiring <span class="arr">&rarr;</span></a>
+      </div>
+      <div class="panel2">
+        <div>
+          <span class="label red">Vendors and contractors</span>
+          <h3>Work with Studio Dotbox.</h3>
+          <p style="margin-top:12px">Vendors, contractors and consultants register through our empanelment forms, not through The Form.</p>
+        </div>
+        <a class="ib ghost" href="/work-with-us">Go to Work with us <span class="arr">&rarr;</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. REGISTRATION FORM -->
+<section class="section" id="register">
+  <div class="container">
+    <div class="head">
+      <span class="label">Registration</span>
+      <h2>Register for The Form.</h2>
+      <p class="muted" style="margin-top:16px">For architects registered with the Council of Architecture. Fields marked <span style="color:var(--red)">*</span> are required.</p>
+    </div>
+    <form class="reg" id="formReg" novalidate>
+      <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off">
+      <div class="fgrid">
+        <div class="field"><label for="f-name">Full name <i>*</i></label><input id="f-name" name="Full name" autocomplete="name" required></div>
+        <div class="field"><label for="f-coa">COA registration no. <i>*</i></label><input id="f-coa" name="COA registration no" placeholder="CA/2019/12345" required></div>
+        <div class="field"><label for="f-year">Year of passing out <i>*</i></label><input id="f-year" name="Year of passing out" type="number" inputmode="numeric" min="1960" max="2030" placeholder="2019" required></div>
+        <div class="field"><label for="f-firm">Firm name <i>*</i></label><input id="f-firm" name="Firm name" autocomplete="organization" required><span class="hint">Write &ldquo;Not with a firm&rdquo; if this does not apply.</span></div>
+        <div class="field"><label for="f-role">Your role <i>*</i></label>
+          <select id="f-role" name="Role" required>
+            <option value="">Select</option>
+            <option>Principal or founder</option>
+            <option>Partner</option>
+            <option>Associate</option>
+            <option>Employed architect</option>
+            <option>Freelance architect</option>
+            <option>Academic</option>
+            <option>Other</option>
+          </select></div>
+        <div class="field"><label for="f-exp">Years in practice <i>*</i></label>
+          <select id="f-exp" name="Years in practice" required>
+            <option value="">Select</option>
+            <option>0 to 2</option><option>3 to 5</option><option>6 to 10</option><option>11 to 20</option><option>More than 20</option>
+          </select></div>
+        <div class="field"><label for="f-city">City <i>*</i></label><input id="f-city" name="City" autocomplete="address-level2" required></div>
+        <div class="field"><label for="f-state">State or UT <i>*</i></label>
+          <select id="f-state" name="State" required>
+            <option value="">Select</option>
+            <option>Andhra Pradesh</option>
+            <option>Arunachal Pradesh</option>
+            <option>Assam</option>
+            <option>Bihar</option>
+            <option>Chhattisgarh</option>
+            <option>Goa</option>
+            <option>Gujarat</option>
+            <option>Haryana</option>
+            <option>Himachal Pradesh</option>
+            <option>Jharkhand</option>
+            <option>Karnataka</option>
+            <option>Kerala</option>
+            <option>Madhya Pradesh</option>
+            <option>Maharashtra</option>
+            <option>Manipur</option>
+            <option>Meghalaya</option>
+            <option>Mizoram</option>
+            <option>Nagaland</option>
+            <option>Odisha</option>
+            <option>Punjab</option>
+            <option>Rajasthan</option>
+            <option>Sikkim</option>
+            <option>Tamil Nadu</option>
+            <option>Telangana</option>
+            <option>Tripura</option>
+            <option>Uttar Pradesh</option>
+            <option>Uttarakhand</option>
+            <option>West Bengal</option>
+            <option>Andaman and Nicobar Islands</option>
+            <option>Chandigarh</option>
+            <option>Dadra and Nagar Haveli and Daman and Diu</option>
+            <option>Delhi</option>
+            <option>Jammu and Kashmir</option>
+            <option>Ladakh</option>
+            <option>Lakshadweep</option>
+            <option>Puducherry</option>
+          </select></div>
+        <div class="field"><label for="f-phone">WhatsApp number <i>*</i></label><input id="f-phone" name="WhatsApp number" type="tel" inputmode="tel" autocomplete="tel" placeholder="+91" required></div>
+        <div class="field"><label for="f-email">Email <i>*</i></label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+        <fieldset class="field full"><legend>Purpose of being on The Form <i>*</i></legend>
+          <div class="checks" id="purpose">
+            <label><input type="checkbox" name="Purpose" value="Hiring interns or architects">Hiring interns or architects</label>
+            <label><input type="checkbox" name="Purpose" value="Networking with architects">Networking with architects</label>
+            <label><input type="checkbox" name="Purpose" value="Vendors and contractors">Finding vendors and contractors</label>
+            <label><input type="checkbox" name="Purpose" value="Project referrals">Project referrals and collaboration</label>
+            <label><input type="checkbox" name="Purpose" value="Industry news and resources">Industry news and resources</label>
+            <label><input type="checkbox" name="Purpose" value="Learning and practice knowledge">Learning about running a practice</label>
+          </div></fieldset>
+        <div class="field full"><label for="f-liked">What did you like about The Form? <i>*</i></label><textarea id="f-liked" name="What they liked about The Form" required></textarea></div>
+        <div class="field"><label for="f-heard">How did you hear about The Form? <i>*</i></label>
+          <select id="f-heard" name="How they heard" required>
+            <option value="">Select</option>
+            <option>Referred by an architect</option><option>Instagram</option><option>LinkedIn</option><option>WhatsApp</option><option>Studio Dotbox website</option><option>Other</option>
+          </select></div>
+        <div class="field"><label for="f-web">Website or Instagram</label><input id="f-web" name="Website or Instagram" placeholder="Optional"></div>
+        <div class="field full"><label class="consent"><input type="checkbox" id="f-consent" required>I am a COA registered architect. I agree to keep the groups professional: no spam, no unrelated promotion, and respect for every member.</label></div>
+      </div>
+      <div class="form-foot">
+        <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        <button class="ib" type="submit" id="formBtn">Submit and pick groups <span class="arr">&rarr;</span></button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- 6. FAQ -->
+<section class="section faq" id="faq">
+  <div class="container faq-wrap">
+    <div>
+      <span class="label">Questions</span>
+      <h2>Before you join.</h2>
+    </div>
+    <div>
+      <details><summary>Who can join The Form?</summary><p>Architects registered with the Council of Architecture, whether you run a practice, work in a firm or freelance. Students join The Grid instead.</p></details>
+      <details><summary>Is membership free?</summary><p>Yes. Registering and joining your state groups is free.</p></details>
+      <details><summary>How many state groups can I join?</summary><p>Up to three. Most members pick the state they practise in and the states where they take projects.</p></details>
+      <details><summary>Why do you ask for my COA number?</summary><p>It keeps The Form for architects only. Every registration is checked before a member is approved into a group.</p></details>
+      <details><summary>I am already in a group. Do I still register?</summary><p>Yes. Existing members also register through this form and introduce themselves, so the member record is complete.</p></details>
+      <details><summary>How does hiring support work?</summary><p>Hiring support is for members, and details are shared on request. Send your requirement to <a data-link="emailHref">studiodotbox@gmail.com</a>.</p></details>
+      <details><summary>I am a vendor or contractor. Can I join?</summary><p>The Form is for architects. Vendors and contractors register on <a href="/work-with-us">Work with us</a>.</p></details>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <span>&copy; Studio Dotbox, 2026. A studio-based practice, based in Noida.</span>
+    <span><a href="/">Home</a> &nbsp;&middot;&nbsp; <a href="/the-grid">The Grid</a> &nbsp;&middot;&nbsp; <a href="/contact">Contact</a> &nbsp;&middot;&nbsp; <a data-link="emailHref">studiodotbox@gmail.com</a></span>
+  </div>
+</footer>
+
+<div class="sticky" role="region" aria-label="Register for The Form">
+  <div class="meta"><b>The Form</b><span class="muted">Free for COA architects</span></div>
+  <a href="#register">Register</a>
+</div>
+
+<script>
+/* ============================================================
+   EDIT HERE. Every link on the page comes from this block.
+   Leave a link as "" to hide its buttons.
+   ============================================================ */
+var CONFIG = {
+  /* Google Sheet: paste the Apps Script web app URL (ends in /exec). Every registration becomes a new row. */
+  sheetEndpoint: "https://script.google.com/macros/s/AKfycbyjOY3KuxG4NnEhnco3h_Q3cnkW5l5LIxMMlaS6G1DziMLvPCIQ-jWghcxbT2MR0kI9/exec",
+  /* Web3Forms access key: same key as the contact form. Sends you an email per registration. Optional. */
+  web3formsKey: "1eece3d9-c615-48be-b1fd-73515a6e6e9b",
+  thankYouPage: "/the-form-thank-you",
+  links: {
+    hiringEnquiry: "mailto:studiodotbox@gmail.com?subject=Hiring%20support%20through%20The%20Form",
+    emailHref:     "mailto:studiodotbox@gmail.com"
+  }
+};
+
+(function () {
+  document.querySelectorAll('[data-link]').forEach(function (el) {
+    var url = CONFIG.links[el.dataset.link];
+    if (!url) { el.style.display = 'none'; return; }
+    el.setAttribute('href', url);
+  });
+
+  var form = document.getElementById('formReg');
+  var msg = document.getElementById('formMsg');
+  var btn = document.getElementById('formBtn');
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    msg.textContent = '';
+    var bad = Array.prototype.find.call(form.querySelectorAll('[required]'), function (el) {
+      return el.type === 'checkbox' ? !el.checked : !String(el.value).trim();
+    });
+    var purposes = form.querySelectorAll('#purpose input:checked');
+    if (bad) { msg.textContent = 'Please fill in every required field.'; bad.focus(); return; }
+    if (!purposes.length) { msg.textContent = 'Please pick at least one purpose.'; form.querySelector('#purpose input').focus(); return; }
+    var email = form.querySelector('#f-email');
+    if (!email.checkValidity()) { msg.textContent = 'Please check your email address.'; email.focus(); return; }
+    var hasMail = CONFIG.web3formsKey && CONFIG.web3formsKey.indexOf('YOUR_') !== 0;
+    var hasSheet = !!CONFIG.sheetEndpoint;
+    if (!hasMail && !hasSheet) {
+      msg.textContent = 'Registration is not connected yet. Please write to studiodotbox@gmail.com.'; return;
+    }
+
+    var data = new FormData(form);
+    data.delete('Purpose');
+    data.append('Purpose', Array.prototype.map.call(purposes, function (p) { return p.value; }).join(', '));
+    var name = form.querySelector('#f-name').value.trim();
+    data.append('subject', 'The Form registration: ' + name);
+    data.append('from_name', 'The Form, studiodotbox.com');
+
+    btn.disabled = true; msg.textContent = 'Submitting...';
+
+    /* Google Sheet copy (one row per registration) */
+    var sheetJob = Promise.resolve(false);
+    if (hasSheet) {
+      var row = new URLSearchParams();
+      data.forEach(function (v, k) { if (k !== 'access_key' && k !== 'botcheck') row.append(k, v); });
+      sheetJob = fetch(CONFIG.sheetEndpoint, { method: 'POST', mode: 'no-cors', body: row })
+        .then(function () { return true; }).catch(function () { return false; });
+    }
+    /* Email copy through Web3Forms */
+    var mailJob = Promise.resolve(false);
+    if (hasMail) {
+      data.append('access_key', CONFIG.web3formsKey);
+      mailJob = fetch('https://api.web3forms.com/submit', { method: 'POST', body: data })
+        .then(function (r) { return r.json(); }).then(function (res) { return !!res.success; })
+        .catch(function () { return false; });
+    }
+
+    Promise.all([sheetJob, mailJob]).then(function (ok) {
+      if (!ok[0] && !ok[1]) {
+        btn.disabled = false;
+        msg.textContent = 'Something went wrong. Please try again, or write to studiodotbox@gmail.com.';
+        return;
+      }
+      try { fbq('track', 'CompleteRegistration', { content_name: 'The Form' }); } catch (err) {}
+      try { sessionStorage.setItem('form_name', name.split(' ')[0]); sessionStorage.setItem('form_state', form.querySelector('#f-state').value); } catch (err) {}
+      location.href = CONFIG.thankYouPage;
+    });
+  });
+})();
+</script>
+</body>
+</html>
