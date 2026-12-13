@@ -1601,8 +1601,9 @@ def build_journal_article(article):
 # ==================== MAIN ====================
 
 HAND_BUILT_PAGES = [
-    "the-grid.html", "the-grid-foundation.html", "the-grid-core.html",
-    "the-grid-launch.html", "the-form.html",
+    "the-grid.html", "the-grid-dot.html", "the-grid-line.html",
+    "the-grid-plane.html", "the-grid-volume.html", "the-grid-space.html",
+    "the-grid-form.html", "the-grid-all-access.html", "the-form.html",
 ]
 
 

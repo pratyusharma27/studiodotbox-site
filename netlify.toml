@@ -28,3 +28,36 @@
   from = "/generate_pages.py"
   to = "/404.html"
   status = 404
+
+# Old Grid track pages (Foundation, Core, Launch) replaced by the six
+# year-wise courses in Dec 2026. Send old links to the course list.
+
+[[redirects]]
+  from = "/the-grid-foundation"
+  to = "/the-grid#courses"
+  status = 301
+
+[[redirects]]
+  from = "/the-grid-foundation.html"
+  to = "/the-grid#courses"
+  status = 301
+
+[[redirects]]
+  from = "/the-grid-core"
+  to = "/the-grid#courses"
+  status = 301
+
+[[redirects]]
+  from = "/the-grid-core.html"
+  to = "/the-grid#courses"
+  status = 301
+
+[[redirects]]
+  from = "/the-grid-launch"
+  to = "/the-grid#courses"
+  status = 301
+
+[[redirects]]
+  from = "/the-grid-launch.html"
+  to = "/the-grid#courses"
+  status = 301
